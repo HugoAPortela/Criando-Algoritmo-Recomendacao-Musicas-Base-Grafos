@@ -1,7 +1,7 @@
 # MusicRec
 Recomendador e reprodutor de música baseado em atividade
 
-Author: Hugo Portela
+Autor: Hugo Portela
 
 ## Visão Geral
 A escolha da música na maioria das vezes depende da sua atividade atual. Se um reprodutor de música consegue detectar a atividade de um usuário e recomendar/tocar uma música com base nela, o engajamento do usuário é reduzido. O MusicRec é um aplicativo Android sensível ao contexto que determina se um usuário está dirigindo, se exercitando, relaxando, etc., e modifica a playlist do usuário de acordo.
